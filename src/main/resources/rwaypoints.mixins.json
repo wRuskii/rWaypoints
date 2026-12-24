@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "dev.ruski.claudeworks.rWaypoints.mixin",
+	"compatibilityLevel": "JAVA_17",
+	"client": [
+		"ClientPlayNetworkHandlerMixin",
+		"GameGuiMixin",
+		"GameRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

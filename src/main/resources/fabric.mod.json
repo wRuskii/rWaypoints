@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "rwaypoints",
+	"version": "${version}",
+	"name": "rWaypoints",
+	"description": "Lunar-style waypoints for OneClient with Apollo (Lunar Client) support: server waypoints, team markers, claim borders and a OneConfig menu.",
+	"authors": [
+		"ruski"
+	],
+	"contact": {
+		"sources": "https://github.com/wRuskii/rWaypoints"
+	},
+	"license": "LGPL-3.0-or-later",
+	"icon": "assets/rwaypoints/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.ruski.claudeworks.rWaypoints.RWaypoints"
+		]
+	},
+	"mixins": [
+		"rwaypoints.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "1.8.9",
+		"pylon": ">=0.3.3",
+		"oneconfigv1": ">=1.12.0",
+		"polycompose": ">=3.2.1",
+		"fabric-language-kotlin": ">=1.14.4+kotlin.2.5.0",
+		"java": ">=21"
+	}
+}
